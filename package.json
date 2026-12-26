@@ -2,6 +2,7 @@
   "name": "support-hub",
   "private": true,
   "description": "Opt-in building blocks for support teams: Zendesk, Slack, Gmail and AI triage around one hub.",
+  "license": "MIT",
   "type": "module",
   "packageManager": "pnpm@11.10.0",
   "engines": {
