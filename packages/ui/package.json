@@ -1,0 +1,26 @@
+{
+  "name": "@support-hub/ui",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Shared React components and page build.",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.tsx",
+    "./build": "./build.mjs",
+    "./theme.css": "./theme.css"
+  },
+  "scripts": {
+    "test": "vitest run --root ../.. packages/ui"
+  },
+  "dependencies": {
+    "@tailwindcss/cli": "^4.3.0",
+    "class-variance-authority": "^0.7.1",
+    "cn": "^0.5.2",
+    "esbuild": "^0.28.0",
+    "lucide-react": "^1.0.0",
+    "radix-ui": "^1.10.0",
+    "react": "^19.3.0",
+    "react-dom": "^19.3.0",
+    "tailwindcss": "^4.3.0"
+  }
+}

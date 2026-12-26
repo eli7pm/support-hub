@@ -1,0 +1,29 @@
+{
+  "name": "@support-hub/slack",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Two-way Slack threads, posted as the agent.",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./threads": "./web/Threads.tsx",
+    "./composer": "./web/Composer.tsx",
+    "./text": "./src/text.ts",
+    "./notes": "./src/notes.ts"
+  },
+  "scripts": {
+    "test": "vitest run --root ../.. packages/slack"
+  },
+  "dependencies": {
+    "@support-hub/core": "workspace:*",
+    "@support-hub/ui": "workspace:*",
+    "node-emoji": "^2.2.0",
+    "react": "^19.3.0",
+    "react-dom": "^19.3.0",
+    "express": "^5.2.0"
+  },
+  "devDependencies": {
+    "@support-hub/testing": "workspace:*",
+    "@support-hub/zendesk": "workspace:*"
+  }
+}

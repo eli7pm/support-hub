@@ -1,0 +1,21 @@
+{
+  "name": "@support-hub/custom-ui-example",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "dependencies": {
+    "@radix-ui/themes": "^3.3.0",
+    "@support-hub/hub": "workspace:*",
+    "@support-hub/ui": "workspace:*",
+    "@support-hub/zendesk": "workspace:*",
+    "react": "^19.3.0",
+    "react-dom": "^19.3.0"
+  },
+  "exports": {
+    "./kit": "./web/kit.tsx",
+    "./hub.css": "./web/hub.css"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "@support-hub/core",
+  "version": "0.1.0",
+  "private": true,
+  "description": "The hub server: plugins, sessions, encrypted storage, logs.",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./shared": "./src/shared.ts"
+  },
+  "scripts": {
+    "test": "vitest run --root ../.. packages/core"
+  },
+  "dependencies": {
+    "express": "^5.2.0"
+  },
+  "devDependencies": {
+    "@support-hub/testing": "workspace:*"
+  }
+}

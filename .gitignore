@@ -1,0 +1,12 @@
+node_modules/
+dist/
+public/
+data/
+*.db*
+.env
+*.zip
+.idea/
+.DS_Store
+test-results/
+playwright-report/
+.private-names

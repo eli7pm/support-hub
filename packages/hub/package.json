@@ -1,0 +1,27 @@
+{
+  "name": "@support-hub/hub",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Hub page: sign-in, people, invites, channels, errors.",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./page": "./web/HubPage.tsx",
+    "./page.css": "./web/hub.css"
+  },
+  "scripts": {
+    "test": "vitest run --root ../.. packages/hub",
+    "build": "node build.mjs"
+  },
+  "dependencies": {
+    "@support-hub/core": "workspace:*",
+    "@support-hub/ui": "workspace:*",
+    "react": "^19.3.0",
+    "react-dom": "^19.3.0",
+    "express": "^5.2.0"
+  },
+  "devDependencies": {
+    "@support-hub/testing": "workspace:*",
+    "@support-hub/slack": "workspace:*"
+  }
+}

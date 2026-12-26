@@ -1,0 +1,32 @@
+{
+  "name": "@support-hub/gmail",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Gmail sidebar: server plugin and Chrome extension.",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./sidebar": "./web/GmailSidebar.tsx",
+    "./mount": "./web/mount.ts"
+  },
+  "scripts": {
+    "test": "vitest run --root ../.. packages/gmail",
+    "build": "node build.mjs"
+  },
+  "dependencies": {
+    "@support-hub/core": "workspace:*",
+    "@support-hub/slack": "workspace:*",
+    "@support-hub/triage": "workspace:*",
+    "@support-hub/ui": "workspace:*",
+    "@inboxsdk/core": "^2.2.0",
+    "react": "^19.3.0",
+    "react-dom": "^19.3.0",
+    "express": "^5.2.0"
+  },
+  "devDependencies": {
+    "@support-hub/testing": "workspace:*",
+    "@support-hub/hub": "workspace:*",
+    "@support-hub/zendesk": "workspace:*",
+    "esbuild": "^0.28.0"
+  }
+}

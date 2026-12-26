@@ -1,0 +1,29 @@
+{
+  "name": "@support-hub/zendesk",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Zendesk tickets and the ticket sidebar.",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./page": "./web/TicketSidebar.tsx",
+    "./page.css": "./web/sidebar.css"
+  },
+  "scripts": {
+    "test": "vitest run --root ../.. packages/zendesk",
+    "build": "node build.mjs"
+  },
+  "dependencies": {
+    "@support-hub/core": "workspace:*",
+    "@support-hub/slack": "workspace:*",
+    "@support-hub/triage": "workspace:*",
+    "@support-hub/ui": "workspace:*",
+    "jose": "^6.3.0",
+    "react": "^19.3.0",
+    "react-dom": "^19.3.0",
+    "express": "^5.2.0"
+  },
+  "devDependencies": {
+    "@support-hub/testing": "workspace:*"
+  }
+}

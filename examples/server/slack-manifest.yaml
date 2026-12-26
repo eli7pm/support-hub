@@ -1,0 +1,10 @@
+display_information:
+  name: Support Hub
+oauth_config:
+  redirect_urls: [https://hub.example.com/auth/slack/callback]
+  scopes:
+    user: [channels:read, groups:read, channels:history, groups:history, chat:write, im:write, users:read, users:read.email, usergroups:read, reactions:read, emoji:read]
+settings:
+  event_subscriptions:
+    request_url: https://hub.example.com/slack/events
+    user_events: [message.channels, message.groups, reaction_added, reaction_removed]

@@ -1,0 +1,11 @@
+{
+  "name": "@support-hub/server-example",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": { "start": "node --env-file=.env server.ts", "zendesk-app": "node --env-file=.env zendesk-app.ts" },
+  "dependencies": {
+    "@support-hub/core": "workspace:*", "@support-hub/gmail": "workspace:*", "@support-hub/hub": "workspace:*",
+    "@support-hub/slack": "workspace:*", "@support-hub/triage": "workspace:*", "@support-hub/zendesk": "workspace:*"
+  }
+}

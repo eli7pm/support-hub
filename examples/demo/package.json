@@ -1,0 +1,25 @@
+{
+  "name": "@support-hub/demo",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "dependencies": {
+    "@support-hub/core": "workspace:*",
+    "@support-hub/slack": "workspace:*",
+    "@support-hub/zendesk": "workspace:*",
+    "@support-hub/hub": "workspace:*",
+    "@support-hub/triage": "workspace:*",
+    "@support-hub/gmail": "workspace:*",
+    "@support-hub/testing": "workspace:*",
+    "@support-hub/ui": "workspace:*",
+    "express": "^5.2.0",
+    "react": "^19.3.0",
+    "react-dom": "^19.3.0",
+    "@anthropic-ai/sdk": "^1.24.0",
+    "lucide-react": "^1.0.0",
+    "@support-hub/custom-ui-example": "workspace:*"
+  }
+}

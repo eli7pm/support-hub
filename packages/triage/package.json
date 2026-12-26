@@ -1,0 +1,26 @@
+{
+  "name": "@support-hub/triage",
+  "version": "0.1.0",
+  "private": true,
+  "description": "AI triage suggestions with Claude.",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./panel": "./web/TriagePanel.tsx"
+  },
+  "scripts": {
+    "test": "vitest run --root ../.. packages/triage"
+  },
+  "dependencies": {
+    "@support-hub/core": "workspace:*",
+    "@support-hub/ui": "workspace:*",
+    "@anthropic-ai/sdk": "^1.24.0",
+    "react": "^19.3.0",
+    "react-dom": "^19.3.0",
+    "express": "^5.2.0"
+  },
+  "devDependencies": {
+    "@support-hub/testing": "workspace:*",
+    "@support-hub/zendesk": "workspace:*"
+  }
+}
