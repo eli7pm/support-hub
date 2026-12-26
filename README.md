@@ -1,6 +1,21 @@
 # Support Hub
 
+[![Tests](https://github.com/eli7pm/support-hub/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/eli7pm/support-hub/actions/workflows/test.yml)
+
 Tools for support teams around Zendesk, Slack and Gmail. Each one is a plugin, so you turn on only what you need.
+
+![A ticket with the Support Hub sidebar: a Slack thread with a reply from a teammate](docs/ticket.webp)
+
+<details>
+<summary>More screenshots: Gmail and the hub page</summary>
+
+![An email with its ticket, triage and internal notes beside it](docs/gmail.webp)
+
+![The hub page, where admins choose allowed channels, mentions and people](docs/hub.webp)
+
+</details>
+
+The screenshots come from the demo. The people and data are made up, and the pages around the sidebar only imitate Zendesk and Gmail.
 
 | Package | What it adds | Needs |
 | --- | --- | --- |
@@ -119,3 +134,9 @@ In `examples/server`, copy `.env.example` to `.env`, choose your `FEATURES`, and
 - Plugins run in the same program, so separate storage prevents mistakes but doesn't stop a malicious plugin. Install only ones you trust.
 - Plugins share the list of people and the error log.
 - The packages aren't set up for publishing to npm yet.
+
+## License
+
+[MIT](LICENSE). The components in `packages/ui/src/components/ui` come from shadcn/ui, also under [MIT](packages/ui/src/components/ui/LICENSE).
+
+Not affiliated with Zendesk, Slack, Google or Anthropic.
